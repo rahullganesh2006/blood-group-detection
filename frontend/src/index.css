@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50/70 text-clinical-900 font-sans antialiased min-h-screen selection:bg-crimson-100 selection:text-crimson-800;
+  }
+}
+
+@layer components {
+  /* Clinical White Cards */
+  .card-clinical {
+    @apply bg-white rounded-2xl border border-slate-200/80 shadow-clinical-card 
+           hover:shadow-clinical-hover hover:border-slate-300 transition-all duration-200;
+  }
+
+  .card-clinical-active {
+    @apply bg-white rounded-2xl border border-crimson-200 shadow-crimson-glow transition-all duration-200;
+  }
+
+  /* Professional Buttons */
+  .btn-crimson {
+    @apply px-5 py-2.5 bg-crimson-600 hover:bg-crimson-700 text-white font-semibold 
+           rounded-xl shadow-sm hover:shadow-md hover:shadow-crimson-600/20
+           active:scale-[0.98] transition-all duration-150 disabled:opacity-40 disabled:cursor-not-allowed
+           flex items-center justify-center gap-2;
+  }
+
+  .btn-clinical-outline {
+    @apply px-4 py-2 bg-white hover:bg-slate-50 text-clinical-700 hover:text-clinical-900 font-medium 
+           rounded-xl border border-slate-300 hover:border-slate-400 shadow-sm transition-all duration-150
+           flex items-center justify-center gap-2;
+  }
+
+  /* Clinical Status Badges */
+  .badge-clinical {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .badge-crimson-subtle {
+    @apply badge-clinical bg-crimson-50 text-crimson-700 border border-crimson-200;
+  }
+
+  .badge-emerald-subtle {
+    @apply badge-clinical bg-emerald-50 text-emerald-700 border border-emerald-200;
+  }
+
+  .badge-slate-subtle {
+    @apply badge-clinical bg-slate-100 text-slate-700 border border-slate-200;
+  }
+}
+
+/* ── 1. Laser Beam Up-Down Animation ────────────────────────────────────────── */
+@keyframes laserSweep {
+  0% { top: 2%; opacity: 0.95; }
+  50% { top: 96%; opacity: 0.95; }
+  100% { top: 2%; opacity: 0.95; }
+}
+
+.laser-beam {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, transparent 0%, #ef4444 20%, #ffffff 50%, #ef4444 80%, transparent 100%);
+  box-shadow: 
+    0 0 12px 3px rgba(239, 68, 68, 0.85),
+    0 0 25px 6px rgba(220, 38, 38, 0.45);
+  animation: laserSweep 1.6s ease-in-out infinite;
+  z-index: 30;
+}
+
+.laser-glow-trail {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 50px;
+  background: linear-gradient(180deg, rgba(239, 68, 68, 0.28) 0%, transparent 100%);
+  animation: laserSweep 1.6s ease-in-out infinite;
+  z-index: 20;
+  pointer-events: none;
+}
+
+/* ── 2. Blood Cell Cardiac Pulse ────────────────────────────────────────────── */
+@keyframes bloodCellHeartbeat {
+  0% { transform: scale(1); filter: drop-shadow(0 0 0 rgba(220, 38, 38, 0.6)); }
+  14% { transform: scale(1.1); filter: drop-shadow(0 0 16px rgba(220, 38, 38, 0.7)); }
+  28% { transform: scale(1); filter: drop-shadow(0 0 4px rgba(220, 38, 38, 0.4)); }
+  42% { transform: scale(1.14); filter: drop-shadow(0 0 20px rgba(220, 38, 38, 0.8)); }
+  70% { transform: scale(1); filter: drop-shadow(0 0 0 rgba(220, 38, 38, 0)); }
+  100% { transform: scale(1); filter: drop-shadow(0 0 0 rgba(220, 38, 38, 0)); }
+}
+
+.blood-badge-pulse {
+  animation: bloodCellHeartbeat 2.2s ease-in-out infinite;
+}
+
+/* ── 3. Minutiae Node Points Detection ──────────────────────────────────────── */
+@keyframes nodePing {
+  0% { transform: scale(0.6); opacity: 0.9; }
+  50% { transform: scale(1.4); opacity: 0.3; }
+  100% { transform: scale(0.6); opacity: 0.9; }
+}
+
+.node-point {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #ef4444;
+  box-shadow: 0 0 10px #dc2626;
+  animation: nodePing 1.4s ease-in-out infinite;
+  z-index: 35;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

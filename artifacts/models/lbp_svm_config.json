@@ -1,0 +1,15 @@
+{
+  "classes": [
+    "A+",
+    "A-",
+    "AB+",
+    "AB-",
+    "B+",
+    "B-",
+    "O+",
+    "O-"
+  ],
+  "trained_at": "2026-11-28T15:58:48Z",
+  "feature_length": 2212,
+  "type": "fused_spatial_lbp_svm"
+}

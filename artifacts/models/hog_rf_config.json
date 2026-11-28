@@ -1,0 +1,31 @@
+{
+  "model_key": "hog_rf",
+  "hog_orientations": 9,
+  "hog_pixels_per_cell": [
+    8,
+    8
+  ],
+  "hog_cells_per_block": [
+    2,
+    2
+  ],
+  "image_size": [
+    128,
+    128
+  ],
+  "classes": [
+    "A+",
+    "A-",
+    "AB+",
+    "AB-",
+    "B+",
+    "B-",
+    "O+",
+    "O-"
+  ],
+  "n_estimators": 200,
+  "cv_macro_f1": 0.8754322345508054,
+  "training_time_seconds": 12.547196300001815,
+  "train_samples": 4189,
+  "val_samples": 898
+}

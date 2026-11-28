@@ -1,0 +1,72 @@
+# ── Python ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ── Virtual Environments ───────────────────────────────────────────
+venv/
+.venv/
+env/
+backend/venv/
+backend/.venv/
+
+# ── Environment & Secrets ──────────────────────────────────────────
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle/
+*.pem
+*.key
+
+# ── Datasets & Raw Biometrics (Do NOT commit heavy image data) ─────
+data/raw/
+data/processed/
+data/synthetic_backup/
+temp_github_clone/
+debug_user.png
+extracted_user_fingerprint.bmp
+
+# ── Node / Frontend Dependencies & Builds ──────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+.eslintcache
+
+# ── Model Artifacts (Optional: Keep JSON configs, ignore heavy weights) 
+# Note: GitHub has a 100MB file limit. hog_rf is 27MB, lbp_svm is 47MB.
+# If you want to version them with Git LFS or download on setup, keep them ignored.
+# artifacts/models/*.pkl
+# artifacts/models/*.keras
+
+# ── IDEs, OS & Editor Caches ───────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Jupyter & Testing ──────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ── Logs ───────────────────────────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

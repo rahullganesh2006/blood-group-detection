@@ -1,0 +1,47 @@
+{
+  "total_images": 5985,
+  "class_distribution": {
+    "A+": 565,
+    "A-": 1008,
+    "AB+": 705,
+    "AB-": 760,
+    "B+": 648,
+    "B-": 741,
+    "O+": 851,
+    "O-": 707
+  },
+  "classes_found": [
+    "A+",
+    "A-",
+    "AB+",
+    "AB-",
+    "B+",
+    "B-",
+    "O+",
+    "O-"
+  ],
+  "unreadable_images": 0,
+  "unsupported_formats": 0,
+  "duplicate_count": 15,
+  "warnings": [
+    "Duplicate file detected: cluster_1_1694.BMP == cluster_1_120.BMP",
+    "Duplicate file detected: cluster_4_325.BMP == cluster_4_3003.BMP",
+    "Duplicate file detected: cluster_4_397.BMP == cluster_4_193.BMP",
+    "Duplicate file detected: cluster_4_5675.BMP == cluster_4_4296.BMP",
+    "Duplicate file detected: cluster_5_4907.BMP == cluster_5_2347.BMP",
+    "Duplicate file detected: cluster_2_4268.BMP == cluster_2_2511.BMP",
+    "Duplicate file detected: cluster_2_5333.BMP == cluster_2_2511.BMP",
+    "Duplicate file detected: cluster_2_5356.BMP == cluster_2_2511.BMP",
+    "Duplicate file detected: cluster_2_829.BMP == cluster_2_2511.BMP",
+    "Duplicate file detected: cluster_6_720.BMP == cluster_6_3415.BMP",
+    "Duplicate file detected: cluster_7_1819.BMP == cluster_7_1468.BMP",
+    "Duplicate file detected: cluster_7_4235.BMP == cluster_7_3871.BMP",
+    "Duplicate file detected: cluster_7_5326.BMP == cluster_7_2270.BMP",
+    "Duplicate file detected: cluster_7_5380.BMP == cluster_7_1468.BMP",
+    "Duplicate file detected: cluster_7_5447.BMP == cluster_7_1040.BMP"
+  ],
+  "errors": [],
+  "is_valid": true,
+  "min_samples_per_class": 565,
+  "max_samples_per_class": 1008
+}
